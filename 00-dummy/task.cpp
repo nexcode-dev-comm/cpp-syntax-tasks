@@ -23,5 +23,5 @@
 
 int add(int a, int b) {
     // TODO: replace the line below with your solution
-    return 0;
+    return a + b;
 }
