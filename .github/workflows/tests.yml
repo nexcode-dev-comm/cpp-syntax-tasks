@@ -1,0 +1,30 @@
+name: tests
+
+on:
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Use the official tests from main (changes to test.cpp are ignored)
+        run: |
+          BASE="origin/${{ github.base_ref }}"
+          git checkout "$BASE" -- tests run.sh
+          git ls-tree -r --name-only "$BASE" | grep '/test.cpp$' | xargs git checkout "$BASE" --
+
+      - name: Run the tests of every task changed in this pull request
+        run: |
+          BASE="origin/${{ github.base_ref }}"
+          tasks=$(git diff --name-only "$BASE"...HEAD | grep '/task.cpp$' | xargs -r -n1 dirname | sort -u)
+          if [ -z "$tasks" ]; then
+            echo "No task.cpp was changed - nothing to test."
+            exit 0
+          fi
+          echo "Testing: $tasks"
+          ./run.sh $tasks
