@@ -25,7 +25,16 @@
 // ============================================================
 #include <iostream>
 #include <string>
+using namespace std;
 
 void profile() {
     // TODO
+    string name;
+    int age;
+    string city;
+    cin >> name;
+    cin >> age;
+    cin.ignore();
+    getline(cin, city);
+    cout << name << " (" << age << ") lives in " << city << "\n";
 }
