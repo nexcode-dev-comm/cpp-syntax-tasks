@@ -21,5 +21,14 @@
 #include <iostream>
 
 void printDuration(int totalSeconds) {
-    // TODO
+    int hours = totalSeconds / 3600;
+    int remainingSeconds = totalSeconds % 3600;
+
+    int minutes = remainingSeconds / 60;
+    int seconds = remainingSeconds % 60;
+
+    std::cout << totalSeconds << " seconds = "
+              << hours << " hours, "
+              << minutes << " minutes, "
+              << seconds << " seconds\n";
 }

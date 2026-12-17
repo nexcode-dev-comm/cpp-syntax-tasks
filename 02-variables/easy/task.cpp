@@ -16,7 +16,13 @@
 // ============================================================
 #include <iostream>
 #include <string>
-
+using namespace std;
 void printPerson() {
     // TODO
+    string name = "John";     
+    int age = 35;
+    double height = 1.75;
+    cout << name << " is " << age
+        << " years old and " << height
+        << "m tall" << endl;
 }

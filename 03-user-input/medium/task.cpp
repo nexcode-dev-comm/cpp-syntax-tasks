@@ -21,7 +21,15 @@
 // TEST:  ./run.sh 03-user-input/medium     (Windows: run.bat 03-user-input\medium)
 // ============================================================
 #include <iostream>
+using namespace std;
 
 void calculator() {
-    // TODO
+    int x, y;
+
+    cin >> x;
+    cin >> y;
+
+    cout << x << " + " << y << " = " << x + y << "\n";
+    cout << x << " - " << y << " = " << x - y << "\n";
+    cout << x << " * " << y << " = " << x * y << "\n";
 }

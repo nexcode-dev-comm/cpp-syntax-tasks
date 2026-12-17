@@ -19,7 +19,9 @@
 // TEST:  ./run.sh 01-output/hard     (Windows: run.bat 01-output\hard)
 // ============================================================
 #include <iostream>
-
+using namespace std;
 void printCat() {
-    // TODO
+    cout << " /\\_/\\\n";
+    cout << "( o.o )  \"meow\"\n";
+    cout << " > ^ <\t\\n means new line\n";
 }

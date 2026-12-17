@@ -23,5 +23,11 @@
 
 long long totalSeconds(int days, int hours, int minutes) {
     // TODO
-    return 0;
+    const int SECONDS_PER_MINUTE = 60;
+    const int MINUTES_PER_HOUR = 60;
+    const int HOURS_PER_DAY = 24;
+    
+    return (long long)days * HOURS_PER_DAY * MINUTES_PER_HOUR * SECONDS_PER_MINUTE
+         + (long long)hours * MINUTES_PER_HOUR * SECONDS_PER_MINUTE
+         + (long long)minutes * SECONDS_PER_MINUTE; 
 }

@@ -15,7 +15,8 @@
 // TEST:  ./run.sh 01-output/easy      (Windows: run.bat 01-output\easy)
 // ============================================================
 #include <iostream>
-
+using namespace std;
 void printHello() {
     // TODO
+    cout << "Hello World!\nI am learning C++\n";
 }

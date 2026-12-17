@@ -14,8 +14,12 @@
 //
 // TEST:  ./run.sh 01-output/medium     (Windows: run.bat 01-output\medium)
 // ============================================================
+
 #include <iostream>
+using namespace std;
 
 void printQuote() {
-    // TODO
+    cout << "She said: \"C++ is fun!\"\n";
+    cout << "Name:\tBjarne\n";
 }
+

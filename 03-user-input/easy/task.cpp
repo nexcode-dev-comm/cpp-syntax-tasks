@@ -16,7 +16,9 @@
 // ============================================================
 #include <iostream>
 #include <string>
-
+using namespace std;
 void greet() {
-    // TODO
+    string name;
+    cin >> name;
+    cout << "Hello, " << name << "!" << endl;
 }
